@@ -4,6 +4,7 @@ It also contains the list of teams for the team project.
 
 ## Assessment CW2a ASP.NET Core 6.0 LogBooks
 [Logbooks](https://github.com/Roarsan/CO-550/wiki/CW2a-Individual-LogBooks)
-1. [Logbook 1](https://github.com/Roarsan/CO-550/wiki/LogBook-1)
 
-2.[Logbook 2](https://github.com/Roarsan/CO-550/wiki/LogBook-2) 
+1.[Logbook 1](https://github.com/Roarsan/CO-550/wiki/LogBook-1)
+
+   2.[Logbook 2](https://github.com/Roarsan/CO-550/wiki/LogBook-2) 
