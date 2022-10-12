@@ -8,7 +8,11 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[Answers]
+[1. Git is a free and open-source version control system used to handle small to very large projects efficiently.Linus Torvalds created Git in 2005 for the development of the [Linux](https://www.simplilearn.com/linux-programming-for-beginners-article) kernel.
+
+2.
+]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
