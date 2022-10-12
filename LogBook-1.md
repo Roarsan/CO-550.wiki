@@ -11,7 +11,6 @@
 [Answers]
 
 [1. Git is a free and open-source version control system used to handle small to very large projects efficiently.Linus Torvalds created Git in 2005 for the development of the [Linux](https://www.simplilearn.com/linux-programming-for-beginners-article) kernel.
-
 2.
 ]
 
