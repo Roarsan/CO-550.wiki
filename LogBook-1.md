@@ -11,7 +11,8 @@
 [Answers]
 
 [1.  Git is a free and open-source version control system used for tracking changes in computer files.Linus Torvalds created Git in 2005 for the development of the [Linux](https://www.simplilearn.com/linux-programming-for-beginners-article) kernel.
-2. 
+ 2. Push send a set of commits and the objects they point to to a remote, Pull copies a set of commits and referred objects from a remote and Commit creates a new snapshot of the project, pointing to updated directories, files, etc.
+ 3. 
 ]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
