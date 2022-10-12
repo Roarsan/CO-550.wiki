@@ -8,3 +8,5 @@ The logbooks contain a series of practical and theoretical tasks focussed on usi
 | 04   | Contoso part 2, related data, sorting, filtering, paging | 25%  |
 | 05   | Blazor Shopping basket | 25%  |
 |    | TOTAL MARKS | 100%  |
+
+_LOgbook1_
