@@ -37,4 +37,7 @@
 
 ***
 ### 3.Use Case Diagrams
+ 1. Website Name
 ![Feature1-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20000407.png)
+ 2. Website Logo
+![Feature2-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20000925.png)
