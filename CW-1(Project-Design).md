@@ -1,0 +1,13 @@
+## CW1 Mark Scheme (35% of Module mark)
+
+| Project Deliverable  | Minimum | Max Mark |
+| -------------------- |---------|:----:|
+| Project Background   | 250 Words | 10  |
+| Feature List         | 10 Features | 10  |
+| Use Case Diagrams    | 10 Use cases | 20  |
+| Use Case Documentation  | 6 Documented | 10  |
+| ERD Diagrams         | 6 Entities | 20  |
+| Class Diagrams       | 6 Classes | 10  |
+| User Stories  | 6 Stories |  10  |
+| Extra Designs        | 2 Designs | 10  |
+| <strong>TOTAL MARKS</strong>          |           | <strong>100</strong> |
