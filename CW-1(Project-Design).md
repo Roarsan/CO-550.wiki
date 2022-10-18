@@ -1,6 +1,10 @@
-### Project Design By Team(Roshan,Jyoti & Narinder)
+#  Project Design By Team(Roshan,Jyoti & Narinder)
+
+***
+
 
 ## CW1 Mark Scheme (35% of Module mark)
+
 
 | Project Deliverable  | Minimum | Max Mark |
 | -------------------- |---------|:----:|
@@ -13,3 +17,19 @@
 | User Stories  | 6 Stories |  10  |
 | Extra Designs        | 2 Designs | 10  |
 | <strong>TOTAL MARKS</strong>          |           | <strong>100</strong> |
+
+***
+
+
+
+### 2.Feature List
+ 1. Website Name
+ 2. Website Logo
+ 3. Search Bar
+ 4. Descriptions
+ 5. Navigation Bar
+ 6. Images
+ 7. Login Form
+ 8. Internal Links
+ 9. Customer Reviews
+ 10.Social Media Icons
