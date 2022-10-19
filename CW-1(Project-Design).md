@@ -25,9 +25,9 @@
 ### 2.Feature List
  1. Website Name
  2. Website Logo
- 3. Search Bar
+ 3. Navigation Bar
  4. Descriptions
- 5. Navigation Bar
+ 5. Search Bar
  6. Payment Method
  7. Login Form
  8. Offers
