@@ -49,3 +49,7 @@
  3. Search Bar
 
 ![Feature3-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20003146.png)
+
+ 4. Descriptions
+
+![Feature4-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20220517.png)
