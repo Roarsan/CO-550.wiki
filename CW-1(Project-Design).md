@@ -27,9 +27,9 @@
  2. Website Logo
  3. Navigation Bar
  4. Search Bar
- 5. Description
- 6. Payment Method
- 7. Login Form
+ 5. Login Form
+ 6. Description 
+ 7. Payment Method
  8. Offers
  9. Customer Reviews
       
@@ -55,6 +55,9 @@
 
 ![Feature3-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20003146.png)
 
- 5.Descriptions
+5. Login Form
+![Feature6-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20223147.png)
+
+ 6.Descriptions
 
 ![Feature4-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20220517.png)
