@@ -26,8 +26,8 @@
  1. Website Name
  2. Website Logo
  3. Navigation Bar
- 4. Descriptions
- 5. Search Bar
+ 4. Search Bar
+ 5. Description
  6. Payment Method
  7. Login Form
  8. Offers
@@ -46,10 +46,15 @@
 
 ![Feature2-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20000925.png)
 
- 3. Search Bar
+ 3. Navigation Bar
+
+![Feature5-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20221632.png)
+
+
+ 4. Search-Bar
 
 ![Feature3-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20003146.png)
 
- 4. Descriptions
+ 5.Descriptions
 
 ![Feature4-Use Case](https://github.com/Roarsan/CO-550/blob/master/TeamProject(CW1)/Screenshot%202022-10-19%20220517.png)
