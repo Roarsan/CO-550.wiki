@@ -28,9 +28,9 @@
  3. Search Bar
  4. Descriptions
  5. Navigation Bar
- 6. Images
+ 6. Payment Method
  7. Login Form
- 8. Internal Links
+ 8. Offers
  9. Customer Reviews
       
     10.Social Media Icons
