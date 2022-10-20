@@ -29,7 +29,7 @@
  4. Search Bar
  5. Login Form
  6. Description 
- 7. Payment Method
+ 7. Checkout Method
  8. Offers
  9. Customer Reviews
       
