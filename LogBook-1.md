@@ -70,6 +70,9 @@ Explain why it would not be advantageous to build your own user registration and
 
 
 ### Reference
+
+***
+
 1.Parveez, S. H. (2021). What is Git. Available at: https://www.simplilearn.com/tutorials/git-tutorial/what-is-git .(Accessed: 15 Oct 2022).
 
 2.twalberg (2011) Difference between a push / pull and commit in source tree?, Stack Overflow. Available at: https://stackoverflow.com/questions/18017800/difference-between-a-push-pull-and-commit-in-source-tree (Accessed: October 15, 2022). 
