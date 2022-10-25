@@ -66,7 +66,9 @@ Explain why it would not be advantageous to build your own user registration and
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+[INSERT ANSWERS HERE
+
+1.]
 
 
 ### Reference
