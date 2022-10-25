@@ -24,19 +24,6 @@
 6. An Issue in [GitHub](https://www.geeksforgeeks.org/ultimate-guide-git-github/) is a sort of bug tracker for a project which has its own section in every repository. It can be used for discussions which include a variety of things like reporting a bug on that repository, asking questions or even asking for a particular feature.
 ]
 
-### Reference
-1.Parveez, S. H. (2021). What is Git. Available at: https://www.simplilearn.com/tutorials/git-tutorial/what-is-git .(Accessed: 15 Oct 2022).
-
-2.twalberg (2011) Difference between a push / pull and commit in source tree?, Stack Overflow. Available at: https://stackoverflow.com/questions/18017800/difference-between-a-push-pull-and-commit-in-source-tree (Accessed: October 15, 2022). 
-
-3.Rajora, H. (2022) What is Git clone and how to clone a repository in Git?, TOOLSQA. Available at: https://www.toolsqa.com/git/git-clone/ (Accessed: October 15, 2022). 
-
-4.(no date) Git Branch. Available at: https://www.w3schools.com/git/git_branch.asp (Accessed: October 15, 2022). 
-
-5.What is a pull request? (2021) PagerDuty. Available at: https://www.pagerduty.com/resources/learn/what-is-a-pull-request/ (Accessed: October 15, 2022). 
-
-6.Gupta, V. (2020) Issues in github, GeeksforGeeks. Available at: https://www.geeksforgeeks.org/issues-in-github/ (Accessed: October 15, 2022). 
-
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
 [ANSWER 
@@ -80,3 +67,19 @@ Explain why it would not be advantageous to build your own user registration and
 4. Explain Dependancy Injection
 
 [INSERT ANSWERS HERE]
+
+
+### Reference
+1.Parveez, S. H. (2021). What is Git. Available at: https://www.simplilearn.com/tutorials/git-tutorial/what-is-git .(Accessed: 15 Oct 2022).
+
+2.twalberg (2011) Difference between a push / pull and commit in source tree?, Stack Overflow. Available at: https://stackoverflow.com/questions/18017800/difference-between-a-push-pull-and-commit-in-source-tree (Accessed: October 15, 2022). 
+
+3.Rajora, H. (2022) What is Git clone and how to clone a repository in Git?, TOOLSQA. Available at: https://www.toolsqa.com/git/git-clone/ (Accessed: October 15, 2022). 
+
+4.(no date) Git Branch. Available at: https://www.w3schools.com/git/git_branch.asp (Accessed: October 15, 2022). 
+
+5.What is a pull request? (2021) PagerDuty. Available at: https://www.pagerduty.com/resources/learn/what-is-a-pull-request/ (Accessed: October 15, 2022). 
+
+6.Gupta, V. (2020) Issues in github, GeeksforGeeks. Available at: https://www.geeksforgeeks.org/issues-in-github/ (Accessed: October 15, 2022). 
+
+7.What is minification: Why minify JS, HTML, CSS files: CDN guide: Imperva (2019) Learning Center. Available at: https://www.imperva.com/learn/performance/minification/ (Accessed: October 15, 2022). 
