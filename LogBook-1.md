@@ -11,11 +11,11 @@
 [Answers
 
 
-1. Git is a free and open-source version control system used for tracking changes in computer files.Linus Torvalds created Git in 2005 for the development of the [Linux](https://www.simplilearn.com/linux-programming-for-beginners-article) kernel.
+1. Git is a free and open-source version control system used for tracking changes in computer files.Linus Torvalds created Git in 2005 for the development of the [Linux](https://www.simplilearn.com/linux-programming-for-beginners-article) kernel.(Parveez, 2021)
   
-2. Push sends a set of commits and the objects they point to a remote repositories, Pull copies a set of commits and referred objects from a remote repositories and Commit creates a new snapshot of the project, pointing to updated directories, files, etc.
+2. Push sends a set of commits and the objects they point to a remote repositories, Pull copies a set of commits and referred objects from a remote repositories and Commit creates a new snapshot of the project, pointing to updated directories, files, etc.(twalberg, 2002)
 
-3. Cloning is a process of creating an identical copy of a Git Remote Repository to the local machine.When we clone a repository, all the files are downloaded to the local machine but the remote git repository remains unchanged
+3. Cloning is a process of creating an identical copy of a Git Remote Repository to the local machine.When we clone a repository, all the files are downloaded to the local machine but the remote git repository remains unchanged.(Rajora, 2022)
 
 4. In Git, a branch is a new/separate version of the main repository.When the work is complete, a branch can be merged with the main project.
 
@@ -23,6 +23,19 @@
 
 6. An Issue in [GitHub](https://www.geeksforgeeks.org/ultimate-guide-git-github/) is a sort of bug tracker for a project which has its own section in every repository. It can be used for discussions which include a variety of things like reporting a bug on that repository, asking questions or even asking for a particular feature.
 ]
+
+### Reference
+1.Parveez, S. H. (2021). What is Git. Available at: https://www.simplilearn.com/tutorials/git-tutorial/what-is-git .(Accessed: 15 Oct 2022).
+
+2.twalberg (2011) Difference between a push / pull and commit in source tree?, Stack Overflow. Available at: https://stackoverflow.com/questions/18017800/difference-between-a-push-pull-and-commit-in-source-tree (Accessed: October 15, 2022). 
+
+3.Rajora, H. (2022) What is Git clone and how to clone a repository in Git?, TOOLSQA. Available at: https://www.toolsqa.com/git/git-clone/ (Accessed: October 15, 2022). 
+
+4.(no date) Git Branch. Available at: https://www.w3schools.com/git/git_branch.asp (Accessed: October 15, 2022). 
+
+5.What is a pull request? (2021) PagerDuty. Available at: https://www.pagerduty.com/resources/learn/what-is-a-pull-request/ (Accessed: October 15, 2022). 
+
+6.Gupta, V. (2020) Issues in github, GeeksforGeeks. Available at: https://www.geeksforgeeks.org/issues-in-github/ (Accessed: October 15, 2022). 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
