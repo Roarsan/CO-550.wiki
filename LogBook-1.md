@@ -82,4 +82,6 @@ Explain why it would not be advantageous to build your own user registration and
 
 6.Gupta, V. (2020) Issues in github, GeeksforGeeks. Available at: https://www.geeksforgeeks.org/issues-in-github/ (Accessed: October 15, 2022). 
 
-7.What is minification: Why minify JS, HTML, CSS files: CDN guide: Imperva (2019) Learning Center. Available at: https://www.imperva.com/learn/performance/minification/ (Accessed: October 15, 2022). 
+7.What is minification: Why minify JS, HTML, CSS files: CDN guide: Imperva (2019) Learning Center. Available at: https://www.imperva.com/learn/performance/minification/ (Accessed: October 15, 2022).
+
+8.What is bootstrap and why you should use it in web development (2021) YogiHosting. Available at: https://www.yogihosting.com/what-is-bootstrap/ (Accessed: October 15, 2022).  
