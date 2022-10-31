@@ -13,8 +13,8 @@ is entered.
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml) ]*
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml.cs) ]*  
 
-*[[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143642.png)]*
 
+![](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143642.png)
 
 ## Task 2 (4 marks)
 
@@ -24,7 +24,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/CurrencyConverter.cshtml.cs) ]*
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143719.png)]*
+![](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143719.png)
 
 ## Question 3 (2 markS)
 
