@@ -10,8 +10,6 @@ is entered.
 
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/tree/master/WebApplication1) ]*
 
-*[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml) ]*
-*[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml.cs) ]*  
 
 
 ![](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143642.png)
