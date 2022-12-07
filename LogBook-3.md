@@ -15,8 +15,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/logbook3-task1)]
-[[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME](https://github.com/Roarsan/logbook3-task1/blob/master/Screenshot%202022-11-06%20173841.png)]
+[[LINK TO MY GITHUB CODE](https://github.com/Roarsan/logbook3-task1)]
+[[ SCREENSHOTS INCLUDING MY NAME](https://github.com/Roarsan/logbook3-task1/blob/master/Screenshot%202022-11-06%20173841.png)]
 
  
 ## Task 2 MVC Movies (8 Marks)
