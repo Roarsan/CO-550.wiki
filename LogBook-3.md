@@ -52,7 +52,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[[LINK TO MY GITHUB CODE](https://github.com/Roarsan/Asp_RazorContoso2)]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 4 MVC Contoso (10 marks)
@@ -71,7 +71,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[[LINK TO MY GITHUB CODE](https://github.com/Roarsan/AspMvcContoso)]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Question 5 (1 mark)
