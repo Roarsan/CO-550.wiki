@@ -9,7 +9,8 @@ is entered.
 
 
 *[ [ LINK TO MY GITHUB CODE ](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml) ]*
-*[ [ LINK TO MY GITHUB CODE ](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml.cs) ]*
+
+*[ [ LINK TO MY GITHUB CODE 2 ](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml.cs) ]*
 
 
 
@@ -21,7 +22,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[ [LINK TO My GITHUB CODE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/CurrencyConverter.cshtml) ]*
 
-*[ [ LINK TO MY GITHUB CODE ](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/CurrencyConverter.cshtml.cs) ]*
+*[ [ LINK TO MY GITHUB CODE 2](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/CurrencyConverter.cshtml.cs) ]*
 
 ![](https://github.com/Roarsan/CO-550/blob/master/Screenshot%202022-10-25%20143719.png)
 
