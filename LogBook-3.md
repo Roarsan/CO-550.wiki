@@ -33,8 +33,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[ LINK TO MY GITHUB CODE HERE](https://github.com/Roarsan/WebApplication2)]
+[[SCREENSHOTS INCLUDE MY NAME](https://github.com/Roarsan/WebApplication2/blob/master/Screenshot%202022-11-06%20174255.png)]
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
