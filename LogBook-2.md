@@ -8,7 +8,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 
-*[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index.cshtml) ]*
+*[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/tree/master/WebApplication1) ]*
 
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml) ]*
 *[ [INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/CO-550/blob/master/WebApplication1/Pages/Index1.cshtml.cs) ]*  
