@@ -16,7 +16,8 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [[LINK TO MY GITHUB CODE](https://github.com/Roarsan/logbook3-task1)]
-[[ SCREENSHOTS INCLUDING MY NAME](https://github.com/Roarsan/logbook3-task1/blob/master/Screenshot%202022-11-06%20173841.png)]
+![](https://github.com/Roarsan/logbook3-task1/blob/master/Screenshot%202022-11-06%20173841.png)
+
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -34,7 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [[ LINK TO MY GITHUB CODE HERE](https://github.com/Roarsan/WebApplication2)]
-[[SCREENSHOTS INCLUDING MY NAME](https://github.com/Roarsan/WebApplication2/blob/master/Screenshot%202022-11-06%20174255.png)]
+![](https://github.com/Roarsan/WebApplication2/blob/master/Screenshot%202022-11-06%20174255.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -53,7 +54,7 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [[LINK TO MY GITHUB CODE](https://github.com/Roarsan/Asp_RazorContoso2)]
-[[SCREENSHOTS INCLUDING MY NAME](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/logbbok3task3SS.png)]
+![](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/logbbok3task3SS.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -72,7 +73,7 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [[LINK TO MY GITHUB CODE](https://github.com/Roarsan/AspMvcContoso)]
-[[SCREENSHOTS INCLUDING MY NAME](https://github.com/Roarsan/AspMvcContoso/blob/master/LB3SS.png)]
+![](https://github.com/Roarsan/AspMvcContoso/blob/master/LB3SS.png)
 
 ## Question 5 (1 mark)
 
