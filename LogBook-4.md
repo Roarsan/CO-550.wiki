@@ -69,7 +69,16 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/dropdatabase.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/initialmigrate.png)
+![INSERT SCREENSHOTS FOR EACH POINT](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/DATAanotation.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/datetimeremoved.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/clientsidevalidation.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/addesecondMigration.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/u%5BdateCourse.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/updatestudent.png)
+![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/new%20entities.png)
+
 
 ***
 
