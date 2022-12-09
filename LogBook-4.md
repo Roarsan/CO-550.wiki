@@ -16,12 +16,12 @@ their enrolled course details on the one page/view
 * Razor Details
 
 [[ LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/Asp_RazorContoso2)] 
-[[MY SCREENSHOT HERE](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/LB4SSs1.png)]
+![](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/LB4SSs1.png)
 
 * Mvc Details
 
 [[LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
- [[MY SCREENSHOT HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)]
+![](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)
 
 ## Question 3 (4 marks) Overposting
 
@@ -42,9 +42,9 @@ Provide evidence for the following in the form of screenshots:
 -	Student statistics page
 
 [[LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
- [[MY SCREENSHOT HERE 1](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS2.png)]
-[[MY SCREENSHOT HERE 2](https://github.com/Roarsan/AspMvcContoso/blob/master/lb4ss3.png)]
-[[MY SCREENSHOT HERE 3](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS4.png)]
+![](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS2.png) 
+![](https://github.com/Roarsan/AspMvcContoso/blob/master/lb4ss3.png)
+![](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS4.png)
 
 
 ## Task 5 (20 marks) – Tutorial Work
