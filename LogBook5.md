@@ -25,7 +25,9 @@ You may use Products the same as those used in your team project.
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
+![](https://github.com/Roarsan/RoshanBlazorApp1/blob/master/productlist.png)
 2. Shopping Cart Screen Shot
+![](https://github.com/Roarsan/RoshanBlazorApp1/blob/master/cart.png)
 
 ## Derek Blazor Videos
 1. [Introduction to Blazor](https://youtu.be/j7QOrQgWBQE)    
