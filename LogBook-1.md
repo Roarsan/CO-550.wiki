@@ -73,8 +73,8 @@ Explain why it would not be advantageous to build your own user registration and
 > View means the presentation of the model in a particular format.
 > Controller responds to the user input and performs interactions on the data model objects. The controller receives the input, optionally validates it and then passes the input to the model.
 
-2.!Demostration Image
-[Razor Syntax in Pages](https://github.com/Roarsan/CO-550/blob/master/lb2.png)
+2.Demostration Image
+![Razor Syntax in Pages](https://github.com/Roarsan/CO-550/blob/master/lb2.png)
 
 3.Razor Pages is sometimes described as implementing the [MVVM (Model, View ViewModel)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) pattern. The MVVM pattern is applied to applications where the presentation and model share the same layer. A main feature of MVVM is that the view is updated automatically to reflect changes to the underlying model. This process is usually controlled by two way binding and an implementation of the Observer pattern.
 
