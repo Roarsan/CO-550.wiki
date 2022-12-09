@@ -21,9 +21,10 @@ You may use Products the same as those used in your team project.
 7. A Shopping Item Razor Component
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
 
 The products listed must be unique to yourself
+
+[Github Code Here](https://github.com/Roarsan/RoshanBlazorApp1)
 1. Product List Screen Shot
 ![](https://github.com/Roarsan/RoshanBlazorApp1/blob/master/productlist.png)
 2. Shopping Cart Screen Shot
