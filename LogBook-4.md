@@ -13,8 +13,15 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
-[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)] [[INSERT YOUR SCREENSHOT HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)]
+* Razor Details
+
+[[ LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/Asp_RazorContoso2)] 
+[[MY SCREENSHOT HERE](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/LB4SSs1.png)]
+
+* Mvc Details
+
+[[LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
+ [[MY SCREENSHOT HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)]
 
 ## Question 3 (4 marks) Overposting
 
@@ -34,10 +41,10 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
- [[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS2.png)]
-[[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/lb4ss3.png)]
-[[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS4.png)]
+[[LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
+ [[MY SCREENSHOT HERE 1](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS2.png)]
+[[MY SCREENSHOT HERE 2](https://github.com/Roarsan/AspMvcContoso/blob/master/lb4ss3.png)]
+[[MY SCREENSHOT HERE 3](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS4.png)]
 
 
 ## Task 5 (20 marks) – Tutorial Work
