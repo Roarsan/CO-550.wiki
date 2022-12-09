@@ -5,6 +5,7 @@
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
 [Answer
+
 ->The biggest advantage to server-side Blazor over MVC is that you will be getting the behavior of a single page application (SPA), i.e. rich feeling app with no full page postbacks.
 
 ->In Blazor you are developing components and not Views.Depending on how you structure you code components lead to smaller reusable chunks of UI as opposed to views which tend to be whole pages]
