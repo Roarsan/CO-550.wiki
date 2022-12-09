@@ -90,19 +90,20 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[
-> Database First is a process to create an application where you create the database and tables first and then generate entities using the datbase.
+[Answers
+-> Database First is a process to create an application where you create the database and tables first and then generate entities using the datbase.
 
-> In Code First approach, entities or classes are created first with the primary focus on the domain of an application. You can start creating classes and required properties, without designing the database that matches the entities.
+-> In Code First approach, entities or classes are created first with the primary focus on the domain of an application. You can start creating classes and required properties, without designing the database that matches the entities.
 
-> Model First allows you to create a new model using the Entity Framework Designer and then generate a database schema from the model.
+-> Model First allows you to create a new model using the Entity Framework Designer and then generate a database schema from the model.
 ]
 
 ## Question 7 (2 mark): 
 
 Which of the approaches are we using in the ASP.NET tutorials?
 
-[We are using Code First Approach.]
+[ANSWERS
+-> We are using Code First Approach.]
 
 ## Reference
 
