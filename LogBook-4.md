@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+[Scaffolding is a technique used by many MVC frameworks like ASP.NET MVC, Ruby on Rails, Cake PHP and Node.JS etc., to generate code for basic CRUD (create, read, update, and delete) operations against your database effectively. Further you can edit or customize this auto generated code according to your need. Scaffold templates allow you to quickly build a functional data-driven Website.]
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -14,10 +14,14 @@ Modify the Student Details page so that it shows the student details together wi
 their enrolled course details on the one page/view
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)] [[INSERT YOUR SCREENSHOT HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)]
 
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+[Over psoting occurs during the model binding phase of a Razor Pages request. It happens when a user sends data in a request that you weren't expecting to be there, and that data is used to modify state on the server.
+By creating a nested InputModel in your Razor Page, and only using BindProperty on this single type. This keeps your vulnerable surface-area very explicit, while not exposing other values that you might need to display the Razor view correctly]
 
 ## Task 4 (20 marks) – Sort and Filter
 
@@ -30,7 +34,11 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
+ [[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS2.png)]
+[[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/lb4ss3.png)]
+[[INSERT SCREENSHOTS HERE](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS4.png)]
+
 
 ## Task 5 (20 marks) – Tutorial Work
 
@@ -55,3 +63,11 @@ Migrations:
 
 
 [INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+
+***
+
+## REFERENCE
+1.www.dotnettricks.com. (n.d.). Understanding ASP.NET MVC Scaffolding. [online] Available at: https://www.dotnettricks.com/learn/mvc/understanding-aspnet-mvc-scaffolding#:~:text=Scaffolding%20is%20a%20technique%20used%20by%20many%20MVC [Accessed 8 Dec. 2022].
+2.Andrew Lock | .NET Escapades. (2020). Preventing mass assignment or over posting with Razor Pages in ASP.NET Core. [online] Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/.[Accessed 8 Dec. 2022].
+
+***
