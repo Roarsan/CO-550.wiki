@@ -13,12 +13,12 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-* Razor Details
+->* Razor Details
 
 [[ LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/Asp_RazorContoso2)] 
 ![](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/LB4SSs1.png)
 
-* Mvc Details
+->* Mvc Details
 
 [[LINK TO My CODE REPOSITORY HERE](https://github.com/Roarsan/AspMvcContoso)]
 ![](https://github.com/Roarsan/AspMvcContoso/blob/master/LB4SS1.png)
@@ -27,8 +27,9 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
-[Over psoting occurs during the model binding phase of a Razor Pages request. It happens when a user sends data in a request that you weren't expecting to be there, and that data is used to modify state on the server.
-By creating a nested InputModel in your Razor Page, and only using BindProperty on this single type. This keeps your vulnerable surface-area very explicit, while not exposing other values that you might need to display the Razor view correctly]
+[Answers
+->Over psoting occurs during the model binding phase of a Razor Pages request. It happens when a user sends data in a request that you weren't expecting to be there, and that data is used to modify state on the server.
+We can create nested InputModel in your Razor Page, and only use BindProperty on  single types. This keeps your vulnerable surface-area very explicit, while not exposing other values that you might need to display the Razor view correctly]
 
 ## Task 4 (20 marks) – Sort and Filter
 
@@ -67,6 +68,8 @@ Migrations:
 -	Successfully create and apply a new database migration
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
+
+***
 
 
 ![INSERT SCREENSHOTS FOR EACH POINT ](https://github.com/Roarsan/Asp_RazorContoso2/blob/master/dropdatabase.png)
