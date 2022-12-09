@@ -68,8 +68,16 @@ Explain why it would not be advantageous to build your own user registration and
 
 [INSERT ANSWERS HERE
 
-1.]
+1.MVC (Model-View-Controller) is an architectural design pattern that encourages improved application organization through a separation of concerns.
+> Model is responsible for managing the data of the application. It receives user input from the controller.
+> View means the presentation of the model in a particular format.
+> Controller responds to the user input and performs interactions on the data model objects. The controller receives the input, optionally validates it and then passes the input to the model.
 
+2.![Razor Syntax in Pages](https://github.com/Roarsan/CO-550/blob/master/lb1.png)
+
+3.Razor Pages is sometimes described as implementing the [MVVM (Model, View ViewModel)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) pattern. The MVVM pattern is applied to applications where the presentation and model share the same layer. A main feature of MVVM is that the view is updated automatically to reflect changes to the underlying model. This process is usually controlled by two way binding and an implementation of the Observer pattern.
+
+4.DotNET supports the dependency injection (DI) software design pattern, which is a technique for achieving [Inversion of Control (IoC)](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles#dependency-inversion) between classes and their dependencies. Dependency injection in .NET is a built-in part of the framework, along with configuration, logging, and the options pattern.
 
 ### Reference
 
@@ -90,3 +98,14 @@ Explain why it would not be advantageous to build your own user registration and
 7.What is minification: Why minify JS, HTML, CSS files: CDN guide: Imperva (2019) Learning Center. Available at: https://www.imperva.com/learn/performance/minification/ (Accessed: October 15, 2022).
 
 8.What is bootstrap and why you should use it in web development (2021) YogiHosting. Available at: https://www.yogihosting.com/what-is-bootstrap/ (Accessed: October 15, 2022).  
+
+9.What is Model-View and Control? [online] Available at: https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-model-view-control-mvc/#:~:text=The%20goal%20of%20MVC%20is%20to%20help%20structure [Accessed 1 Dec. 2022].
+
+10. The Razor Pages PageModel | Learn Razor Pages. [online] Available at: https://www.learnrazorpages.com/razor-pages/pagemodel#:~:text=Razor%20Pages%20is%20sometimes%20described%20as%20implementing%20the [Accessed 1 Dec. 2022].
+
+11.IEvangelist (n.d.). Dependency injection - .NET. [online] learn.microsoft.com. Available at: https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection [Accessed 1 Dec. 2022].
+
+‌
+‌
+
+‌
