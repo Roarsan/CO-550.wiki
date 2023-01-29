@@ -20,13 +20,14 @@ Your third year project report is typical of academic formal reports.
 
 ***
 ### Updated Feature List
-1.A customer can view available Shoes and view their details.
-2.A customer can add a selected pair of shoes to the shopping basket .
-3.A customer can checkout for their basket and pay for the shoes.
-4.A customer can view the before and after discounted price .
-5.A customer and staff can register an account for themselves and login.
-6.A member of staff can add and edit a detail of a pair of shoes like:size,price and name.
-7.A member of staff can upload image of a particular pair of shoes to the website.
-8.A member of staff can filter product list by size, sort by price and search by name.
-9.A member of staff can Save Cutomer details in database.
-10.A member of staff can create type and categories for the shoes.
+1. A customer can view available Shoes and view their details.
+1. A customer can add a selected pair of shoes to the shopping basket .
+1. A customer can summarize their order and place an order.
+1. A customer can view the before and after discounted price.
+1. A customer and staff can register an account for themselves and login.
+1. A member of staff can add and edit a detail of a pair of shoes like:size,price and name.
+1. A member of staff can upload image of a particular pair of shoes to the website.
+1. A member of staff can filter product list by size, sort by price and search by name.
+1. A member of staff can Save Cutomer details in database.
+1. A member of staff can create type and categories for the shoes.
+
